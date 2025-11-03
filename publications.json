@@ -1,0 +1,75 @@
+[
+  {
+    "title": "Multimodal Healthcare AI: Identifying and Designing Clinically Relevant Vision-Language Applications for Radiology",
+    "authors": "Nur Yildirim, Hannah Richardson, Maria Teodora Wetscherek, Junaid Bajwa, Joseph Jacob, Mark Ames Pinnock, Stephen Harris, Daniel Coelho De Castro, Shruthi Bannur, Stephanie Hyland, Pratik Ghosh, Mercy Ranjit, Kenza Bouzid, Anton Schwaighofer, Fernando Pérez-García, Harshita Sharma, Ozan Oktay, Matthew Lungren, Javier Alvarez-Valle, Aditya Nori, Anja Thieme",
+    "venue": "CHI 2024",
+    "year": 2024,
+    "acmLink": "https://doi.org/10.1145/3613904.3642013",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3613904.3642013",
+    "video": "https://www.youtube.com/watch?v=25wbeLtGq-k",
+    "image": "assets/images/thumb-chi2024c.jpg"
+  },
+  {
+    "title": "Investigating Why Clinicians Deviate from Standards of Care: Liberating Patients from Mechanical Ventilation in the ICU",
+    "authors": "Nur Yildirim, Susanna Zlotnikov, Aradhana Venkat, Gursimran Chawla, Jennifer Kim, Leigh A Bukowski, Jeremy M Kahn, James McCann, John Zimmerman",
+    "venue": "CHI 2024",
+    "year": 2024,
+    "acmLink": "https://doi.org/10.1145/3613904.3641982",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3613904.3641982",
+    "video": "https://www.youtube.com/watch?v=hirbZhpWHW8",
+    "award": "Best Paper Honorable Mention",
+    "image": "assets/images/thumb-chi2024b.jpg"
+  },
+  {
+    "title": "Sketching AI Concepts with Capabilities and Examples: AI Innovation in the Intensive Care Unit",
+    "authors": "Nur Yildirim, Susanna Zlotnikov, Deniz Sayar, Jeremy M Kahn, Leigh A Bukowski, Sher Shah Amin, Kathryn A Riman, Billie S Davis, John S Minturn, Andrew J King, Dan Ricketts, Lu Tang, Venkatesh Sivaraman, Adam Perer, Sarah M Preum, James McCann, John Zimmerman",
+    "venue": "CHI 2024",
+    "year": 2024,
+    "acmLink": "https://doi.org/10.1145/3613904.3641896",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3613904.3641896",
+    "video": "https://www.youtube.com/watch?v=9dEdE1yESLo",
+    "image": "assets/images/thumb-chi2024a.jpg"
+  },
+  {
+    "title": "Creating Design Resources to Scaffold the Ideation of AI Concepts",
+    "authors": "Nur Yildirim, Changhoon Oh, Deniz Sayar, Kayla Brand, Supritha Challa, Violet Turri, Nina Crosby Walton, Anna Elise Wong, Jodi Forlizzi, James McCann, John Zimmerman",
+    "venue": "DIS 2023",
+    "year": 2023,
+    "acmLink": "https://doi.org/10.1145/3563657.3596058",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3563657.3596058",
+    "video": "https://www.youtube.com/watch?v=32O8ClueB_Q",
+    "award": "Best Paper Honorable Mention",
+    "image": "assets/images/thumb-dis2023.jpg"
+  },
+  {
+    "title": "Investigating Practices and Opportunities for Cross-functional Collaboration around AI Fairness in Industry Practice",
+    "authors": "Wesley Hanwen Deng, Nur Yildirim, Monica Chang, Motahhare Eslami, Kenneth Holstein, Michael Madaio",
+    "venue": "FAccT 2023",
+    "year": 2023,
+    "acmLink": "https://doi.org/10.1145/3593013.3594037",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3593013.3594037",
+    "video": "https://www.youtube.com/watch?v=0IX8c7OfiiE",
+    "image": "assets/images/thumb-facct2023.jpg"
+  },
+  {
+    "title": "Investigating How Practitioners Use Human-AI Guidelines: A Case Study on the People + AI Guidebook",
+    "authors": "Nur Yildirim, Mahima Pushkarna, Nitesh Goyal, Martin Wattenberg, Fernanda Viégas",
+    "venue": "CHI 2023",
+    "year": 2023,
+    "acmLink": "https://doi.org/10.1145/3544548.3580900",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3544548.3580900",
+    "video": "https://www.youtube.com/watch?v=JyLlkJEgNlE",
+    "award": "Best Paper Honorable Mention",
+    "image": "assets/images/thumb-chi2023.jpg"
+  },
+  {
+    "title": "How Experienced Designers of Enterprise Applications Engage AI as a Design Material",
+    "authors": "Nur Yildirim, Alex Kass, Teresa Tung, Connor Upton, Donnacha Costello, Robert Giusti, Sinem Lacin, Sara Lovic, James M O'Neill, Rudi O'Reilly Meehan, Eoin Ó Loideáin, Azzurra Pini, Medb Corcoran, Jeremiah Hayes, Diarmuid J Cahalane, Gaurav Shivhare, Luigi Castoro, Giovanni Caruso, Changhoon Oh, James McCann, Jodi Forlizzi, John Zimmerman",
+    "venue": "CHI 2022",
+    "year": 2022,
+    "acmLink": "https://doi.org/10.1145/3491102.3517491",
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3491102.3517491",
+    "video": "https://www.youtube.com/watch?v=magOt4qVLkY",
+    "image": "assets/images/thumb-chi2022.jpg"
+  }
+]

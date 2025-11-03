@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Nur Yildirim",
+    "role": "Lab Director",
+    "image": "assets/profiles/nur.jpg",
+    "url": "https://nuryildirim.github.io/"
+  },
+  {
+    "name": "Siwan Kim",
+    "role": "PhD Student (UVA SDS)",
+    "image": "assets/profiles/siwan.jpg",
+    "url": "https://www.linkedin.com/in/kimux0103/"
+  },
+  {
+    "name": "Shelly Schwartz",
+    "role": "Masters Student (UVA SDS)",
+    "image": "assets/profiles/shelly.jpg",
+    "url": "https://www.linkedin.com/in/shelly-schwartz"
+  },
+  {
+    "name": "Gabriel Lau",
+    "role": "Medical Student (UVA SOM)",
+    "image": "assets/profiles/gabe.jpg",
+    "url": "https://www.linkedin.com/in/gabrielklau/"
+  },
+  {
+    "name": "Hanyu Jie Liu",
+    "role": "Medical Student (UVA SOM)",
+    "image": "assets/profiles/jie.jpg",
+    "url": "https://www.linkedin.com/in/hanyu-liu-287364272"
+  },
+  {
+    "name": "Hubert Dariusz Zając",
+    "role": "Research Affiliate (UCPH CS)",
+    "image": "assets/profiles/hubert.jpg",
+    "url": "https://scholar.google.com/citations?user=rr-Z8FAAAAAJ&hl=da"
+  },
+  {
+    "name": "Rachel Zhong",
+    "role": "Research Affiliate (UW HCDE)",
+    "image": "assets/profiles/rachel.jpg",
+    "url": "https://scholar.google.com/citations?user=S96pQXkAAAAJ&hl=en"
+  }
+]
