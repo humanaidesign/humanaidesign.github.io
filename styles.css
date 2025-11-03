@@ -151,7 +151,7 @@ footer {
 }
 
 section h2 {
-  font-size: 2rem;
+  font-size: 1.8rem;
   margin-bottom: 2rem;
   font-weight: 600;
 }
@@ -434,6 +434,7 @@ section h2 {
 
 .join-card h4 {
   font-size: 1.2rem;
+  margin-bottom: 0.5rem;
 }
 
 .footer-content {
@@ -532,6 +533,10 @@ section h2 {
     padding: 2rem 20px;
   }
 
+  section h2 {
+    font-size: 2rem;
+  }
+
   footer {
     padding: 4rem 20px;
   }
@@ -582,6 +587,6 @@ section h2 {
   }
 
   .person-card p {
-    font-size: 0.9rem;
+    font-size: 0.8rem;
   }
 }
