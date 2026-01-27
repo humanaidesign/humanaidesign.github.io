@@ -145,10 +145,19 @@ function animateHumanEmoji() {
   }, 3000)
 }
 
+// Set current year in footer
+function setCurrentYear() {
+  const yearElement = document.getElementById('year')
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear()
+  }
+}
+
 // Initialize when page loads
 document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu()
   loadPeople()
   loadPublications()
   animateHumanEmoji()
+  setCurrentYear()
 })
