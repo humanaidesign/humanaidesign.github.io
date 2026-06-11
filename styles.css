@@ -461,7 +461,13 @@ section h2 {
   gap: 0.5rem;
 }
 
-.hyperlink a {
+.footer-sponsors {
+  max-width: 900px;
+  margin: 0 auto 3rem;
+}
+
+.hyperlink a,
+.footer-sponsors a {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -471,7 +477,8 @@ section h2 {
   transition: transform 0.3s ease;
 }
 
-.hyperlink a:hover {
+.hyperlink a:hover,
+.footer-sponsors a:hover {
   color: var(--color-blue);
 }
 
