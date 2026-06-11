@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI Design Sprints: Facilitating AI Innovation within Cross-functional Industry Teams",
+    "authors": "Nur Yildirim, Kayur Patel, Florian Dusch, Dennis Knopf, Melike Yusufoglu, Dominik Schuler, Kenneth Holstein, Jodi Forlizzi, James McCann, John Zimmerman",
+    "venue": "DIS 2026",
+    "year": 2026,
+    "acmLink": "https://doi.org/10.1145/3800645.3812991",
+    "pdf": "https://www.researchgate.net/profile/Nur-Yildirim/publication/404358635_AI_Design_Sprints_Facilitating_AI_Innovation_within_Cross-functional_Industry_Teams/links/69f4ee28acd3d67d7100d644/AI-Design-Sprints-Facilitating-AI-Innovation-within-Cross-functional-Industry-Teams.pdf",
+    "image": "assets/images/thumb-dis2026.jpg"
+  },
+  {
     "title": "Multimodal Healthcare AI: Identifying and Designing Clinically Relevant Vision-Language Applications for Radiology",
     "authors": "Nur Yildirim, Hannah Richardson, Maria Teodora Wetscherek, Junaid Bajwa, Joseph Jacob, Mark Ames Pinnock, Stephen Harris, Daniel Coelho De Castro, Shruthi Bannur, Stephanie Hyland, Pratik Ghosh, Mercy Ranjit, Kenza Bouzid, Anton Schwaighofer, Fernando Pérez-García, Harshita Sharma, Ozan Oktay, Matthew Lungren, Javier Alvarez-Valle, Aditya Nori, Anja Thieme",
     "venue": "CHI 2024",
